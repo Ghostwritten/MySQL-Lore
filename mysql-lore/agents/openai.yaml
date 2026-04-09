@@ -1,0 +1,4 @@
+interface:
+  display_name: "MySQL Lore"
+  short_description: "MySQL expert for logs, internals, and deep dives"
+  default_prompt: "Use $mysql-lore to analyze this MySQL issue from logs and explain the underlying mechanism step by step."
